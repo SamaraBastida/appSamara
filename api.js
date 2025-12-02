@@ -1,6 +1,7 @@
 import axios from 'axios';
 
-const API_URL = 'https://teste-samara.onrender.com';
+const API_URL = 'https://backend-py-production-5d65.up.railway.app';
+
 export const api = axios.create({
   baseURL: API_URL,
 });
